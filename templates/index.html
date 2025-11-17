@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Number Guessing Game</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>Number Guessing Game</h1>
+        <p>Guess a number between 1 and 10</p>
+
+        <form method="POST">
+            <input type="number" name="guess" required>
+            <button type="submit">Guess</button>
+        </form>
+
+        <h3>{{ message }}</h3>
+    </div>
+</body>
+</html>
